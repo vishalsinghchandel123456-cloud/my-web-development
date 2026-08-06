@@ -1,0 +1,16 @@
+p{
+    background-color: aquamarine;
+}
+a{
+    color: hsl(189, 58%, 18%);
+    text-decoration: underline;
+}
+span.inline-example {
+    background-color: #fff59d;
+    padding: 2px 4px;
+}
+div.block-example {
+    background-color: lightgray;
+    padding: 10px;
+    border: 1px solid #999;
+}

@@ -1,0 +1,396 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virendra Singh Solar Aata Chakki</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f6f0;
+    color:#333;
+}
+
+/* Header */
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(255,255,255,0.95);
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#2e7d32;
+}
+
+nav a{
+    text-decoration:none;
+    margin-left:25px;
+    color:#444;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff9800;
+}
+
+/* Hero */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1500&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#ff9800;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e68900;
+    transform:translateY(-3px);
+}
+
+/* Sections */
+section{
+    padding:90px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    color:#2e7d32;
+    margin-bottom:50px;
+}
+
+/* Products */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#2e7d32;
+}
+
+.price{
+    color:#ff9800;
+    font-size:22px;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+/* About */
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.about p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+}
+
+.contact-box{
+    background:white;
+    max-width:600px;
+    margin:auto;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+
+input,textarea{
+    width:100%;
+    padding:15px;
+    margin:12px 0;
+    border-radius:10px;
+    border:1px solid #ddd;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#2e7d32;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+/* Footer */
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:10px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.about{
+    grid-template-columns:1fr;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🌾 Virendra Singh Solar Aata Chakki</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Fresh Flour. Pure Oil.</h1>
+
+<p>Healthy Food Starts With Quality Ingredients.</p>
+
+<a href="#products" class="btn">Explore Products</a>
+
+</div>
+
+</section>
+
+<section id="products">
+
+<h2 class="title">Our Products</h2>
+
+<div class="products">
+
+<div class="card">
+
+<img src="chakki aata.webp" alt="Fresh Wheat Aata">
+
+<div class="card-content">
+
+<h3>🌾 Fresh Wheat Aata</h3>
+
+<p>Stone-ground wheat flour prepared fresh every day.</p>
+
+<div class="price">₹30 / kg</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://m.media-amazon.com/images/I/61JR+Jl8FuL._AC_UF894,1000_QL80_.jpg" alt="Pure Cooking Oil">
+
+<div class="card-content">
+
+<h3>🫒 Pure Cooking Oil</h3>
+
+<p>Premium quality cooking oil for healthy meals.</p>
+
+<div class="price">₹200 / liter</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Us</h2>
+
+<div class="about">
+
+<div>
+
+<p>
+
+Welcome to <b>Virendra Singh Solar Aata Chakki</b>. We provide fresh wheat flour
+and high-quality cooking oil at affordable prices. Every product is
+carefully selected to ensure purity, freshness, and customer
+satisfaction.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact-box">
+
+<p>📍 Jarari Chaubepur Kanpur (nagar)</p>
+
+<p>📞 +91 7887008357</p>
+
+<p>✉ virendrasinghaatachakki@gmail.com</p>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+</section>
+<!-- Feedback Section -->
+
+<section id="feedback">
+
+    <h2 class="title">Customer Feedback</h2>
+
+    <div class="feedback-container">
+ 
+
+        <h3>Share Your Feedback</h3>
+
+        <form>
+
+            <input type="text" placeholder="Your Name" required>
+
+            <select required>
+                <option value="">Rate Us</option>
+                <option>⭐⭐⭐⭐⭐ Excellent</option>
+                <option>⭐⭐⭐⭐ Very Good</option>
+                <option>⭐⭐⭐ Good</option>
+                <option>⭐⭐ Average</option>
+                <option>⭐ Poor</option>
+            </select>
+
+            <textarea rows="5" placeholder="Write your feedback..." required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer>
+
+© 2026 Virendra Singh Solar Aata Chakki • Fresh Flour & Pure Cooking Oil
+
+</footer>
+
+</body>
+</html>

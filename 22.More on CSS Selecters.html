@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on Css Selecters</title>
+    <style>
+      /* .boxes *{
+        color : blue;
+        border: 2px solid black;
+       }
+     p , a,.box,  [data -color = "primary"]{
+        padding-top:45px;
+       }*/
+       /* .box:nth-child(even){ 
+         background-color: blue;  
+       }*/
+       .boxes::before{
+        content: "Vishal is good"; 
+        color :aqua;           
+       }
+       .boxes::after{
+        content:"Sigma course is also good";
+        color : red;
+       }
+       ::selection{
+        background-color: black;
+        color: brown;
+       }
+       .box::first-letter{
+        color: peru;
+        font-size: 45px;
+       }
+    </style>
+</head>
+<body>
+    <div class = "boxes">
+        <div class ="box">Hey I am first box</div>
+         <div class ="box">Hey I am a box</div>
+          <div class ="box">Hey I am a box</div>
+          <input type="text" placeholder="Type your name here"
+    </div>
+    
+</body>
+</html>

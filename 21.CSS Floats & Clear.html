@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Floats &Clear</title>
+    <style>
+        .cards{
+            border : 2px solid black;
+            display : flow-root;
+        }
+        img{
+            float:right;
+        }
+        .cards{
+            border : 2px solid red;
+        }
+        .cards:nth-child(3){
+            background-color: aqua;
+            clear:right
+        }
+    </style>
+</head>
+<body>
+    <div class = "cards">
+        <img src = "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_Zuz3haRHrSz0f3bnMlUTGa14Qc7Z5LLQ3-l04P98hv9CMXQU" alt=" "width="230">
+
+        <div class = "cards">
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Libero quasi repellendus iusto sapiente atque quo, pariatur fugiat esse eos porro non! Ipsum, fugit. Deserunt reprehenderit distinctio ut consequuntur amet est!   </p>
+        </div>
+        <div class = "cards">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis, blanditiis iure. Nam cum officiis temporibus beatae doloribus illum accusamus hic, quod ex unde. Nihil cum voluptatum tempora quidem reiciendis! Doloribus dignissimos quam nisi aut neque officia totam similique quis accusamus blanditiis, aliquam doloremque non error. Harum magni exercitationem nesciunt tempore totam quaerat sint molestias laudantium iste dolor a eaque, at vero possimus autem in mollitia? Facere similique consectetur, alias eos amet, quam explicabo, cum sit ut hic beatae facilis atque molestias possimus deleniti porro aliquid suscipit doloremque ipsum iste blanditiis animi repudiandae. Voluptatum explicabo quisquam velit mollitia dolorum placeat et!
+        </div>
+        <div class = "cards">Card 3</div>
+    </div>
+</body>
+</html>
